@@ -1,0 +1,9 @@
+[package]
+name = "lexweave"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Bounded non-accepting walks for selective maximal-munch memoization"
+
+[profile.release]
+overflow-checks = true
